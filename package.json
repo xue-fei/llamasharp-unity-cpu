@@ -1,0 +1,19 @@
+{
+  "name": "llamasharp-unity-cpu",
+  "version": "1.0.1",
+  "displayName": "llamasharp-unity-cpu",
+  "description": "LLamaSharp for unity",
+  "author": {
+    "name": "SciSharp",
+    "url": "https://github.com/SciSharp/LLamaSharp"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xue-fei/llamasharp-unity-cpu"
+  },
+  "keywords": [
+    "unity",
+    "llamasharp-unity-cpu"
+  ],
+  "license": "MIT"
+}
